@@ -67,7 +67,7 @@ Ensure `bitcoind` is running with the provided `bitcoin.conf` settings.
 ### 2. Run Part 1 — Legacy Transactions
 
 ```bash
-python Part1_Legacy.py
+python legacy_transaction.py
 ```
 
 This will output the **TXIDs and raw scripts** for the **A → B** and **B → C** transactions.
@@ -77,7 +77,7 @@ This will output the **TXIDs and raw scripts** for the **A → B** and **B → C
 ### 3. Run Part 2 — SegWit Transactions
 
 ```bash
-python Part2_SegWit.py
+python segwit_transaction.py
 ```
 
 This will output the **TXIDs and witness data** for the **A' → B'** and **B' → C'** transactions.
